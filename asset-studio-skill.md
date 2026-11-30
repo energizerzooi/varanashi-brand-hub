@@ -379,6 +379,7 @@ Comps are **fast**: real layout and real proportions, flat fills instead of fini
 After the pick, iterate one axis at a time so the farm can see what each change did.
 
 ## 9. Copy
+- The brand line is **Varanashi, where tomorrow is sown today.** Where the name is already set directly beside it (a wordmark, or a title immediately above), use **Where tomorrow is sown today.** alone. It is not the logo tagline: the lockup carries REGENERATIVE AGROFOREST as outlined artwork and is unaffected by it.
 - Titles: short, active, no full stop, no eyebrow above them, no "this, not that" construction. A title says one true thing.
 - No AI or production labels on public pieces ("plate", "public domain", "illustration to come", "generated").
 - Hand notes are copy too: they must be true and checkable ("that's us, in the middle" only where the house really is in the middle).
